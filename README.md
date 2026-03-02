@@ -8,7 +8,7 @@ Add this marketplace to Claude Code once per machine:
 
 ```bash
 # Claude Code will prompt you to confirm
-/plugin marketplace add jsh https://github.com/jsh/claude-plugins
+/plugin marketplace add jsh https://github.com/jeremiahshirk/claude-plugins
 ```
 
 Then install individual plugins:
